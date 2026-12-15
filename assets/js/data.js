@@ -54,7 +54,7 @@ window.LAB = {
       { period: "2025", text: { ko: "과학기술정보통신부 장관 표창, 대한민국 과학기술대전", en: "과학기술정보통신부 장관 표창, 대한민국 과학기술대전" } },
       { period: "2025", text: { ko: "국가아젠다사업 선정, 한국연구재단", en: "국가아젠다사업 선정, 한국연구재단" } },
       { period: "2023", text: { ko: "양자이득도전연구사업 선정, 한국연구재단", en: "양자이득도전연구사업 선정, 한국연구재단" } },
-      { period: "2021", text: { ko: "우수신진연구자사업 선정, 한국연구재단", en: "양자이득도전연구사업 선정, 한국연구재단" } },
+      { period: "2021", text: { ko: "우수신진연구자사업 선정, 한국연구재단", en: "우수신진연구자사업 선정, 한국연구재단" } },
     ],
     activities: [
       { period: "2026–", text: { ko: "한국양자정보학회 양자기술활용분과, 간사", en: "한국양자정보학회 양자기술활용분과, 간사" } },
@@ -90,7 +90,7 @@ window.LAB = {
       title: { ko: "양자 컴퓨팅 기반 최적화", en: "Quantum Computing for Practical Applications" },
       text: {
         ko: "양자어닐링부터 게이트 기반 NISQ 컴퓨팅으로 확장하는 최적화 알고리즘과, 일반 최적화 문제를 양자정보로 변환하는 고차 인수분해 머신(HOFM)을 연구합니다.",
-        en: "We develop optimization algorithms that extend from quantum annealing to gate-based NISQ computing, as well as higher-order factorization machines (HOFM) that map general optimization problems into quantum information.."
+        en: "We develop optimization algorithms that extend from quantum annealing to gate-based NISQ computing, as well as higher-order factorization machines (HOFM) that map general optimization problems into quantum information."
       },
       tags: ["Quantum Annealing", "NISQ", "HOFM", "QUBO", "AI for Quantum"]
     },
@@ -206,7 +206,7 @@ window.LAB = {
   /* ---------- 연락처 ---------- */
   contact: [
     { label: { ko: "주소", en: "Address" },    value: { ko: "경희대학교 전자정보대학 337-1호/507호", en: "337-1/507 Electronic Engineering, Kyung Hee University" } },
-    { label: { ko: "이메일", en: "Email" },    value: { ko: "eleest@khu.ac.kr", en: "eleest@]khu.ac.kr" }, mail: true },
-    { label: { ko: "전화", en: "Phone" },      value: { ko: "031-201-2581", en: "[Edit] +82-31-201-2581" } }
+    { label: { ko: "이메일", en: "Email" },    value: { ko: "eleest@khu.ac.kr", en: "eleest@khu.ac.kr" }, mail: true },
+    { label: { ko: "전화", en: "Phone" },      value: { ko: "031-201-2581", en: "+82-31-201-2581" } }
   ]
 };
