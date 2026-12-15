@@ -40,7 +40,7 @@ window.LAB = {
     bio: {},
     interests: [],
     education: [
-      { period: "2009", text: { ko: "경희대학교 물리학전공 이학석사", en: "B.S. Physics, Kyung Hee University, Republic of Korea " } },
+      { period: "2009", text: { ko: "경희대학교 물리학전공 이학사", en: "B.S. Physics, Kyung Hee University, Republic of Korea " } },
       { period: "2015", text: { ko: "서울대학교 나노과학기술 공학박사", en: "Ph.D. Nano Science and Technology, Seoul National University, Republic of Korea" } }
     ],
     career: [
