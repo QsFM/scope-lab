@@ -128,20 +128,6 @@ window.LAB = {
     },
     {
       group: "ms",
-      name: { ko: "박채영(Chae-young Park)", en: "박채영(Chae-young Park)" },
-      role: { ko: "석사과정", en: "M.S. Student" },
-      interest: { ko: "Sim-to-Real, AI for Photonics", en: "Sim-to-Real, AI for Photonics" },
-      email: "pco5094[at]khu.ac.kr", link: "", photo: "assets/img/people/cp.jpg"
-    },
-    {
-      group: "ms",
-      name: { ko: "박재현(Jaehyun Park)", en: "박재현(Jaehyun Park)" },
-      role: { ko: "석사과정", en: "M.S. Student" },
-      interest: { ko: "AESA, AI for Metasurfaces", en: "AESA, AI for Metasurfaces" },
-      email: "toglawogus[at]khu.ac.kr", link: "", photo: "assets/img/people/jhp.jpg"
-    },
-    {
-      group: "ms",
       name: { ko: "김석진(Seokjin Kim)", en: "김석진(Seokjin Kim)" },
       role: { ko: "석사과정", en: "M.S. Student" },
       interest: { ko: "Energy, AI for Photonics", en: "Energy, AI for Photonics" },
@@ -167,6 +153,18 @@ window.LAB = {
       role: { ko: "학석사과정", en: "B.S.-M.S. Student" },
       interest: { ko: "Sim-to-Real, AI for Photonics", en: "Sim-to-Real, AI for Photonics" },
       email: "gamsu0407[at]khu.ac.kr", link: "", photo: "assets/img/people/jyj.jpg"
+    },
+    {
+      group: "alumni",
+      name: { ko: "박채영(Chae-young Park)", en: "박채영(Chae-young Park)" },
+      year: "2026",
+      degree: { ko: "석사", en: "M.S."}
+    },
+    {
+      group: "alumni",
+      name: { ko: "박재현(Jaehyun Park)", en: "박재현(Jaehyun Park)" },
+      year: "2026",
+      degree: { ko: "석사", en: "M.S."}
     },
     {
       group: "alumni",
