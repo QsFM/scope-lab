@@ -12,6 +12,7 @@
 window.PUBS = [
 
   /* ----- 2026 ----- */
+  { year: 2026, type: "journal", title: "Single-Layer Digital Metasurfaces for Multi-Band Frequency Selective Surface via Active Learning", authors: "Jaehyeon Park, Seok-Beom Seo, Sun-Kyung Kim, **Eungkyu Lee**", venue: "IEEE Journal of Selected Topics in Quantum Electronics 33(2), 4700508", tags: ["ai", "em"], doi: "10.1109/JSTQE.2026.3750917" },
   { year: 2026, type: "journal", title: "Distributed quantum approximate optimization algorithm on a quantum-centric supercomputing architecture", authors: "Seongmin Kim, Vincent R Pascuzzi, Zhihao Xu, Tengfei Luo, **Eungkyu Lee**, In-Saeng Suh", venue: "npj Quantum Information", tags: ["ai", "quantum"], featured: true, doi: "" },
   { year: 2026, type: "journal", title: "A review of advancements and challenges in nanoplastics detection", authors: "Renzheng Zhang, Leisha Martin, Amartya Mandal, Yang Liu, Jiaxin Xu, **Eungkyu Lee**, Seunghyun Moon, Wei Xu, Tengfei Luo", venue: "Cell Reports Physical Science", tags: [], doi: "" },
   { year: 2026, type: "journal", title: "Harnessing quantum computing for energy materials: Opportunities and challenges", authors: "Seongmin Kim, In-Saeng Suh, Travis S Humble, Thomas Beck, **Eungkyu Lee**, Tengfei Luo", venue: "ACS Energy Letters 11(2), 1182", tags: ["quantum"], featured: true, doi: "" },
