@@ -158,13 +158,15 @@ window.LAB = {
       group: "alumni",
       name: { ko: "박채영(Chae-young Park)", en: "박채영(Chae-young Park)" },
       year: "2026",
-      degree: { ko: "석사", en: "M.S."}
+      degree: { ko: "석사", en: "M.S."},
+      now: { ko: "ASML", en: "ASML" }
     },
     {
       group: "alumni",
       name: { ko: "박재현(Jaehyun Park)", en: "박재현(Jaehyun Park)" },
       year: "2026",
-      degree: { ko: "석사", en: "M.S."}
+      degree: { ko: "석사", en: "M.S."},
+      now: { ko: "LIG Defense&Aerospace", en: "LIG Defense & Aerospace" }
     },
     {
       group: "alumni",
